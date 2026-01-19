@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 12px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+  margin: 0 auto;
+}
+
+.university {
+  background-color: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+  border: 2px solid #e0e6ed;
+  transition: transform 0.3s ease;
+}
+
+.university:hover {
+  transform: translateY(-5px);
+}
+
+.university img {
+  width: 180px;
+  height: auto;
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 15px;
+  padding: 5px;
+  border-radius: 12px;
+  border: 2px solid #d1d9e6;
+  transition: transform 0.3s ease;
+}
+
+.university img:hover {
+  transform: scale(1.05);
+}
+
+.university::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.university .content {
+  overflow: hidden;
+}
+
+.website {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
